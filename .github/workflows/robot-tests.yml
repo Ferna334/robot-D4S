@@ -19,6 +19,7 @@ on:
         - ghost
         - homol
         - staging
+        - hotfix
         - prod
       test_suite:
         description: 'Suíte de testes para executar'
