@@ -85,6 +85,7 @@ ${selecionarCofre}   //*[@id="formUpload"]/select/option[157]
 ${fileupload}        id=fileupload
 ${novoArquivo}       id=label-new-file
 ${newfile}           //*[@id="page-wrapper"]/div[2]/div[2]/div[2]/div/div[1]/div[2]/ul/li[1]/a
+${botaoSubstituirDocumento}  id=substitute_doc
 
 # =============================================================================
 # ASSINATURA (07-envio-assinatura.robot, 08-envio-grupo-assinatura.robot)
